@@ -20,8 +20,9 @@
       // NuGet versioning reads a bare version as a minimum range, which never
       // proposes an update.
       versioningTemplate: "semver",
-      // A new upstream version starts again at revision 0.
-      autoReplaceStringTemplate: '\\nversion = "{{{newValue}}}0"',
+      // A new upstream version starts again at revision 0. The template is
+      // not a regex: "\\n" here would write a backslash and an "n".
+      autoReplaceStringTemplate: '\nversion = "{{{newValue}}}0"',
     },
   ],
 }
