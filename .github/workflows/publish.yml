@@ -53,7 +53,7 @@ jobs:
           echo "version=$version" >> "$GITHUB_OUTPUT"
       # The checks run package code, so they finish before a token exists. The
       # Windows smoke test passed on Forgejo before this commit reached main.
-      - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
+      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
         if: steps.plan.outputs.publish == 'true'
       - run: tools/check
         if: steps.plan.outputs.publish == 'true'
